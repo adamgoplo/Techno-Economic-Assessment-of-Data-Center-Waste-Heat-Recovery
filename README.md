@@ -5,10 +5,6 @@ This page describes the model behind the MSc thesis *Techno-Economic Assessment 
 Data Center Waste Heat Recovery for District Heating: The Role of Cooling
 Technologies* (Adam Piotr Zielinski, Technical University of Denmark, January 2027).
 
-## Access to the code
-
-The code is in a private repository (https://github.com/adamgoplo/Techno-Economic-Assessment-of-Data-Center-Waste-Heat-Recoveryv2.git). To get access, write to **apzielinski@protonmail.com**
-and say briefly who you are and what you need it for.
 
 ## What the model does
 
