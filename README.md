@@ -7,7 +7,7 @@ Technologies* (Adam Piotr Zielinski, Technical University of Denmark, January 20
 
 ## Access to the code
 
-The code is in a private repository. To get access, write to **apzielinski@protonmail.com**
+The code is in a private repository (https://github.com/adamgoplo/Techno-Economic-Assessment-of-Data-Center-Waste-Heat-Recoveryv2.git). To get access, write to **apzielinski@protonmail.com**
 and say briefly who you are and what you need it for.
 
 ## What the model does
