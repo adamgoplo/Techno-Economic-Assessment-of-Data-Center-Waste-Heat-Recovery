@@ -1,0 +1,115 @@
+﻿where;quantity;unit;computed;printed;ok
+5.2, 7.1;payback A, C0/cf;a;37,507904319485185;38;1
+5.2;payback B, C0/cf;a;43,66810890665049;44;1
+5.2;investment A;MEUR;4,900491106812363;4.9;1
+5.2;net cash flow A;MEUR/a;0,13065222373052127;0.13;1
+5.2;revenue over heat delivered, seasonal;EUR/MWh;36,901965090635;36.9;1
+5.2;3GDH below 4GDH, plant earns nothing;MEUR;2,2436588015951373;2.2;1
+5.2;3GDH below 4GDH, rating and premium;MEUR;0,6715425093965297;0.7;1
+5.1;COP needed at base prices;-;5,261422825871959;5.26;1
+5.1;lowest hourly demand, kappa 0.25;MW;2,3263757396449707;2.3;1
+5.1;heat rejected, kappa 0.25;MWh/a;92,0;92;1
+5.1;hours with rejection;h;457,0;457;1
+Table 6.1;lowest part load, 4GDH flat;%;79,38348012956972;79;1
+5.1;lowest hourly demand, kappa 0.5;MW;1,1631878698224853;1.2;1
+5.1;heat rejected, kappa 0.5;MWh/a;1960,0;1960;1
+5.4;smallest hourly margin, 4GDH flat (text: under 0.1);EUR/MWh;0,07814518828113748;0.08;1
+5.4;heat price above which the plant never runs;EUR/MWh source;9,086186979965582;9.1;1
+5.1;highest COP on 3GDH;-;4,6010595084030275;4.6;1
+5.1;lowest lift on 3GDH;K;34,9;35;1
+5.1;highest lift on 3GDH;K;52,79;53;1
+6.1;COP at 27 to 70 degC;-;3,9261704364802568;3.9;1
+Table 6.1;NPV change, source +/-30 %, daily;MEUR;-0,1391503376208432;;1
+Table 6.1;NPV change, source +/-30 %, weekly;MEUR;-0,11248776683246345;;1
+Table 6.1;NPV change, source +/-30 %, daily and weekly;MEUR;-0,07428031915980857;;1
+Table 6.1;NPV change, source +/-30 %, winter peak;MEUR;-0,20254538857250567;;1
+Table 6.1;NPV change, source +/-30 %, summer peak;MEUR;-0,1105254572265828;;1
+Table 6.1;NPV change, source +/-30 %, smallest;MEUR;-0,07428031915980857;-0.07;1
+Table 6.1;NPV change, source +/-30 %, largest;MEUR;-0,20254538857250567;-0.20;1
+5.9;NPV B at T_b 50, COP held;MEUR;-1,4720133603915628;-1.47;1
+5.9;LCOH B at T_b 50, COP held;EUR/MWh;39,56444694898139;39.6;1
+5.9;NPV A at T_b 45, COP held;MEUR;-1,5599435446142087;-1.56;1
+5.9;LCOH A at T_b 45, COP held;EUR/MWh;39,575702005387015;39.6;1
+5.9;LCOH A at approach 3 K, COP held;EUR/MWh;41,67851743680104;41.7;1
+Table 5.4;NPV A 4G at c_av 17;MEUR;-4,557294574407556;-4.56;1
+Table 5.4;NPV A 4G at c_av 35;MEUR;-2,3136357728124186;-2.31;1
+Table 5.4;NPV A 4G at c_av 50;MEUR;2,8779895985074035;2.88;1
+Table 5.4;NPV A 4G at c_av 59;MEUR;5,992964821299297;5.99;1
+Table 5.4;NPV B 4G at c_av 17;MEUR;-4,425362389024632;-4.43;1
+Table 5.4;NPV B 4G at c_av 35;MEUR;-2,4988293733570988;-2.50;1
+Table 5.4;NPV B 4G at c_av 50;MEUR;2,4414392548115655;2.44;1
+Table 5.4;NPV B 4G at c_av 59;MEUR;5,405679742868181;5.41;1
+Table 5.4;NPV A 3G at c_av 17;MEUR;-5,228837083804086;-5.23;1
+Table 5.4;NPV A 3G at c_av 35;MEUR;-5,228837083804086;-5.23;1
+Table 5.4;NPV A 3G at c_av 50;MEUR;-2,1526964478976023;-2.15;1
+Table 5.4;NPV A 3G at c_av 59;MEUR;1,2788269713517268;1.28;1
+Table 5.4;payback A 4G at c_av 50;a;10;10;1
+Table 5.4;payback A 4G at c_av 59;a;7;7;1
+Table 5.5;none, kappa 0.25: rating;MW;2,930553984088201;2.93;1
+Table 5.5;none, kappa 0.25: delivered;MWh/a;24352,5567586761;24353;1
+Table 5.5;none, kappa 0.25: utilisation;utilisation;0,9955867351570964;0.996;1
+Table 5.5;none, kappa 0.25: SCOP;SCOP;6,691412272816254;6.69;1
+Table 5.5;none, kappa 0.25: investment;MEUR;4,900491106812363;4.90;1
+Table 5.5;none, kappa 0.25: NPV;MEUR;-2,3136357728124186;-2.31;1
+Table 5.5;none, kappa 0.25: LCOH;EUR/MWh;41,68471511521325;41.7;1
+Table 5.5;none, kappa 0.25: p_DC^max;EUR/MWh;-7,859241716833988;-7.9;1
+Table 5.5;none, kappa 0.25: emissions avoided;t/a;4064,4218302781815;4064;1
+Table 5.5;TTES, kappa 0.25: rating;MW;2,930553984088201;2.93;1
+Table 5.5;TTES, kappa 0.25: delivered;MWh/a;24461,74177220749;24462;1
+Table 5.5;TTES, kappa 0.25: utilisation;utilisation;0,9999999999999998;1.000;1
+Table 5.5;TTES, kappa 0.25: SCOP;SCOP;6,688920822973175;6.69;1
+Table 5.5;TTES, kappa 0.25: investment;MEUR;5,2365325093064605;5.24;1
+Table 5.5;TTES, kappa 0.25: NPV;MEUR;-2,566769811717905;-2.57;1
+Table 5.5;TTES, kappa 0.25: LCOH;EUR/MWh;42,38298562254587;42.4;1
+Table 5.5;TTES, kappa 0.25: p_DC^max;EUR/MWh;-8,680638683327924;-8.7;1
+Table 5.5;TTES, kappa 0.25: emissions avoided;t/a;4082,3285552651487;4082;1
+Table 5.5;PTES, kappa 0.25: rating;MW;2,930553984088201;2.93;1
+Table 5.5;PTES, kappa 0.25: delivered;MWh/a;24461,930831374983;24462;1
+Table 5.5;PTES, kappa 0.25: utilisation;utilisation;0,9999999999999998;1.000;1
+Table 5.5;PTES, kappa 0.25: SCOP;SCOP;6,68891653165116;6.69;1
+Table 5.5;PTES, kappa 0.25: investment;MEUR;10,818814488227995;10.82;1
+Table 5.5;PTES, kappa 0.25: NPV;MEUR;-7,65569741578104;-7.66;1
+Table 5.5;PTES, kappa 0.25: LCOH;EUR/MWh;57,02046589913884;57.0;1
+Table 5.5;PTES, kappa 0.25: p_DC^max;EUR/MWh;-25,89104127370275;-25.9;1
+Table 5.5;PTES, kappa 0.25: emissions avoided;t/a;4082,091167790878;4082;1
+Table 5.5;none, kappa 0.5: rating;MW;2,930553984088201;2.93;1
+Table 5.5;none, kappa 0.5: delivered;MWh/a;22176,878575134142;22177;1
+Table 5.5;none, kappa 0.5: utilisation;utilisation;0,905776690757376;0.906;1
+Table 5.5;none, kappa 0.5: SCOP;SCOP;6,655337320763368;6.66;1
+Table 5.5;none, kappa 0.5: investment;MEUR;4,900491106812363;4.90;1
+Table 5.5;none, kappa 0.5: NPV;MEUR;-2,554835329591507;-2.55;1
+Table 5.5;none, kappa 0.5: LCOH;EUR/MWh;43,10578297501856;43.1;1
+Table 5.5;none, kappa 0.5: p_DC^max;EUR/MWh;-9,539080851921243;-9.5;1
+Table 5.5;none, kappa 0.5: emissions avoided;t/a;3698,015391061006;3698;1
+Table 5.5;TTES, kappa 0.5: rating;MW;3,8097201793146613;3.81;1
+Table 5.5;TTES, kappa 0.5: delivered;MWh/a;22334,244575499986;22334;1
+Table 5.5;TTES, kappa 0.5: utilisation;utilisation;0,9123223236085343;0.912;1
+Table 5.5;TTES, kappa 0.5: SCOP;SCOP;6,6515019954545025;6.65;1
+Table 5.5;TTES, kappa 0.5: investment;MEUR;6,09926757085671;6.10;1
+Table 5.5;TTES, kappa 0.5: NPV;MEUR;-3,6027266381146617;-3.60;1
+Table 5.5;TTES, kappa 0.5: LCOH;EUR/MWh;46,34991267583381;46.3;1
+Table 5.5;TTES, kappa 0.5: p_DC^max;EUR/MWh;-13,355119117231775;-13.4;1
+Table 5.5;TTES, kappa 0.5: emissions avoided;t/a;3723,8057453569527;3724;1
+Table 5.5;PTES, kappa 0.5: rating;MW;5,861107968176402;5.86;1
+Table 5.5;PTES, kappa 0.5: delivered;MWh/a;24336,020529143625;24336;1
+Table 5.5;PTES, kappa 0.5: utilisation;utilisation;1,0;1.000;1
+Table 5.5;PTES, kappa 0.5: SCOP;SCOP;6,59793508012026;6.60;1
+Table 5.5;PTES, kappa 0.5: investment;MEUR;15,784598070486537;15.78;1
+Table 5.5;PTES, kappa 0.5: NPV;MEUR;-12,535377154856842;-12.54;1
+Table 5.5;PTES, kappa 0.5: LCOH;EUR/MWh;71,24268123216089;71.2;1
+Table 5.5;PTES, kappa 0.5: p_DC^max;EUR/MWh;-42,3937819993788;-42.4;1
+Table 5.5;PTES, kappa 0.5: emissions avoided;t/a;4045,633986273749;4046;1
+5.4;interface exchanger at 10 K;MEUR;0,5235004506293093;0.5;1
+5.4;interface exchanger at 3 K;MEUR;1,2157269501996477;1.2;1
+3.3.3;exchanger area at 3 K against 10 K;-;2,614747911307179;2.6;1
+5.4;pipeline at 1 MW;MEUR;1,003191296164649;1.0;1
+5.4;pipeline at 10 MW;MEUR;1,8535484867049405;1.9;1
+6.1;electric boiler, 4G;EUR/MWh el;19,31730039268849;19;1
+6.1;heat pump of COP 3, 4G;EUR/MWh el;93,37759509646389;93;1
+6.1;electric boiler, 3G;EUR/MWh el;22,17521145795034;22;1
+6.1;heat pump of COP 3, 3G;EUR/MWh el;186,87773550049675;187;1
+5.3;electricity per MWh of heat;EUR/MWh;25,44746714817921;25.4;1
+6.1;heat of a COP 3 heat pump at the EU price;EUR/MWh;53,199999999999996;53;1
+6.1;that heat above the 4GDH line;EUR/MWh;11,515284884786741;11.5;1
+6.5;gas heat dearer by;EUR/MWh;10,81368349514563;10.8;1
+6.5;base case NPV with that increment;MEUR;1,4290704665756127;1.43;1

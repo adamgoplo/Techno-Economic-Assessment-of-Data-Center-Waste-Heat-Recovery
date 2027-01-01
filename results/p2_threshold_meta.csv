@@ -1,0 +1,16 @@
+﻿key;value
+band_chp_lo;13,565942667531965
+band_chp_hi;20,34891400129795
+band_cap_lo;45,824233248027014
+band_cap_hi;54,21954716861489
+machine_lo_EUR_per_kW;335,4709003482009
+machine_hi_EUR_per_kW;939,3185209749627
+B_minus_A_max;1,2628825349478632
+store_value_max_EUR;-203766,63802160183
+gap_max_EUR_per_MWh;0,011109069083616419
+country_FI;67,4
+country_SE;85,2
+country_DK;123,2
+country_EU-27;159,6
+country_PL;173,5
+country_DE;192,2
